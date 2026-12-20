@@ -1,0 +1,1 @@
+netsh advfirewall firewall add rule name="Android HTML Lab" dir=in action=allow protocol=TCP localport=8765 profile=private
