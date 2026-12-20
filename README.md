@@ -16,9 +16,12 @@
 
 ## 在线版
 
-无需局域网，直接用设备浏览器访问：
+无需局域网，直接用设备浏览器访问（任选其一）：
 
 - GitHub Pages: <https://kang-zhongguo.github.io/Android-HTML-labs-site/>
+- Netlify: <https://android-html-labs-site.netlify.app/>
+- Vercel: <https://android-html-labs-site.vercel.app/>
+- Cloudflare: <https://android-html-labs-site.kangzhongguo.workers.dev/>
 
 ## 功能一览
 
